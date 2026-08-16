@@ -13,7 +13,7 @@ cmake --build build
 
 run the Treex_hw file created in build
 
-./Treex_hw \<path>  \<gap threshold>
+./build/Treex_hw \<path>  \<gap threshold>
 
 
 
